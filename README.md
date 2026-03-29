@@ -2,15 +2,15 @@
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://python.org)
 [![Node.js](https://img.shields.io/badge/Node.js-18+-green.svg)](https://nodejs.org)
-[![RapidAPI](https://img.shields.io/badge/RapidAPI-Marketplace%20Price%20Tracker-blue)](https://rapidapi.com/lulzasaur9192/api/marketplace-price-tracker)
+[![RapidAPI](https://img.shields.io/badge/RapidAPI-Marketplace%20Price%20Tracker-blue)](https://rapidapi.com/lulzasaur9192/api/marketplace-price?utm_source=github-readme&utm_medium=readme&utm_campaign=tcgplayer-price-tracker)
 
-Code examples for tracking **TCGPlayer prices**, **Magic the Gathering prices**, **Pokemon TCG prices**, and more using the [Marketplace Price Tracker API](https://rapidapi.com/lulzasaur9192/api/marketplace-price-tracker).
+Code examples for tracking **TCGPlayer prices**, **Magic the Gathering prices**, **Pokemon TCG prices**, and more using the [Marketplace Price Tracker API](https://rapidapi.com/lulzasaur9192/api/marketplace-price?utm_source=github-readme&utm_medium=readme&utm_campaign=tcgplayer-price-tracker).
 
 Build a **card price tracker**, **price alert bot**, or **TCG arbitrage** tool with these ready-to-run examples.
 
 ## Get API Key
 
-1. Go to [Marketplace Price Tracker on RapidAPI](https://rapidapi.com/lulzasaur9192/api/marketplace-price-tracker)
+1. Go to [Marketplace Price Tracker on RapidAPI](https://rapidapi.com/lulzasaur9192/api/marketplace-price?utm_source=github-readme&utm_medium=readme&utm_campaign=tcgplayer-price-tracker)
 2. Subscribe (free tier available)
 3. Copy your API key from the dashboard
 
